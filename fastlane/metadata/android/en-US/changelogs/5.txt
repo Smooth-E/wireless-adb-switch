@@ -1,3 +1,5 @@
+Attention! Package name and application signature have changed. Please install the new version from GitHub Releases or F-Droid once it's available.
+
 This long-awaited release of WADBS brings new features, translations and internal updates.
 
 - (#29) Fix widget rounding being broken when using an RTL system language

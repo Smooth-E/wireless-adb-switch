@@ -4,14 +4,14 @@
     <a href="https://github.com/Smooth-E/wireless-adb-switch/releases/latest" target="_blank" rel="nofollow noopener">
         <img alt="Get it on GitHub" src="media/badge-github.png" width="40%"/>
     </a>
-    <a href="https://f-droid.org/ru/packages/com.smoothie.wirelessDebuggingSwitch" target="_blank" rel="nofollow noopener">
-        <img alt="Get it on F-Droid" src="media/badge-f-droid.png" width="40%"/>
-    </a>
 </p>
 
 > Read in other languages: [`🇷🇺`](./readme.ru.md) [`🇧🇷`](./readme.pt_br.md) [`🇨🇳`](./readme.zh_cn.md) [`Translate into your language!`](./translate.md)
 
-**WADBS** (short or **Wireless Android Debugging Bridge Switch**) is an app that allows you to switch Android's Wireless Debugging feature on and off quickly.
+>[!WARNING]
+> I lost access to the keystore file used for previous releases of WADBS, therefore WADBS 1.3.1 is signed with a different key and has a new package name: `moe.smoothie.wadbs`. The F-Droid listing will be updated shortly. Use GitHub releases for now.
+
+**WADBS** (short for **Wireless Android Debugging Bridge Switch**) is an app that allows you to switch Android's Wireless Debugging feature on and off quickly.
 It provides several widgets and a quick settings tile to do this. 
 You can also instantly connect to your PC using KDE Connect's clipboard sharing feature (see [scripts](./scripts)).
 
